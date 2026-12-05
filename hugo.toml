@@ -1,9 +1,11 @@
-baseURL = 'vikingshow.github.io/'
+baseURL = 'https://vikingshow.github.io/'
 locale = 'zh-cn'
+languageCode = 'zh-cn'
+defaultContentLanguage = 'zh-cn'
 title = 'BlowrJam'
 theme = 'PaperMod'
 
-[parmas]
+[params]
   defaultTheme = "auto"
   ShowReadingTime = true
   ShowCodeCopyButtons = true
