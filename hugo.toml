@@ -1,0 +1,13 @@
+baseURL = 'vikingshow.github.io/'
+locale = 'zh-cn'
+title = 'BlowrJam'
+theme = 'PaperMod'
+
+[parmas]
+  defaultTheme = "auto"
+  ShowReadingTime = true
+  ShowCodeCopyButtons = true
+
+[cache]
+  [caches.images]
+    dir = ':cacheDir/images'
